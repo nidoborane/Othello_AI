@@ -1,3 +1,9 @@
-# Othello_AI
+# Othello AI
 
-This is a repository containing the code files implementing the Minimax algorithm with Alpha-beta pruning and Monte Carlo Tree Search for an othello game playing agent. 
+Othello agent using minimax with alpha-beta pruning, plus a Monte Carlo Tree Search implementation, with a Pygame board.
+
+- `minimax.ipynb`: alpha-beta search (depth 3, piece-difference heuristic)
+- `mcts.ipynb`: MCTS
+- `main.ipynb`: game loop
+
+Requires numpy, matplotlib, pygame. Update the `%run` paths in `main.ipynb` before running.
